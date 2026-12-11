@@ -1,31 +1,30 @@
+# Hi, I'm Mohammadreza Baheriosgouei
 
-<!--
-**thesooge/thesooge** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**AI & Data Science student at JMU Würzburg · Backend developer (Python/Django) · Building AI agents and automation**
 
-Here are some ideas to get you started:
+I combine a backend engineering background with a focus on applied AI: REST APIs, PostgreSQL optimization, LLM integration with LangChain, and agent workflows with n8n.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-<h1 align="center">Hi 👋, I'm Mohammadreza </h1>
-<h3 align="center">A passionate Backend developer</h3>
+- 🎓 B.Sc. Artificial Intelligence and Data Science, Julius-Maximilians-Universität Würzburg
+- 💼 Backend internships at Rastava GmbH and Intern Intelligence — 15+ REST APIs, JWT/RBAC, Docker, PyTest, Swagger
+- 🛒 Building [Mobile-Market](https://mobilemilani.ir), a full-stack Django e-commerce platform
+- 🤖 Currently exploring AI agents, LLM APIs, and automation with n8n
+- 🌍 Based in Würzburg, Germany · German C1 · English B2 · Persian native · Turkish B1
+- 📫 mohammadreza.baheri2004@gmail.com · [LinkedIn](https://www.linkedin.com/in/mohammadreza-baheri)
 
-- 🌱 I’m currently learning **Django Advance**
+## Tech stack
 
-- 📫 How to reach me **mohammadreza.baheri2004@gmail.com**
+**Languages:** Python · Java · JavaScript · C++ · SQL  
+**Backend:** Django · FastAPI · Flask · REST APIs · Celery  
+**AI & Data:** scikit-learn · TensorFlow · pandas · NumPy · LangChain · n8n  
+**Data & DevOps:** PostgreSQL · Redis · Docker · GitHub Actions · Nginx · Linux
 
+## Featured projects
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://www.linkedin.com/in/mohammadreza-baheri-953393221/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="[www.linkedin.com/in/mohammadreza-baheri-953393221](https://www.linkedin.com/in/mohammadreza-baheri-953393221/)" height="30" width="40" /></a>
-</p>
+- **[Mobile-Market](https://mobilemilani.ir)** — Full-stack e-commerce platform with Django, PostgreSQL, REST APIs, secure authentication, cart logic, and payment-gateway integration.
+- **[Real Gold Shop](https://github.com/thesooge/Real_gold_shop)** — Django e-commerce platform with role-based access control and Linux deployment.
+- **[blog-ai](https://github.com/thesooge/blog-ai)** — AI-assisted blogging project.
+- **[content_generator](https://github.com/thesooge/content_generator)** — Python content-generation tooling.
 
+## Certifications
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
+Harvard CS50 Python · Machine Learning Specialization (Andrew Ng, DeepLearning.AI/Stanford) · Databases & SQL · AI Bootcamp
